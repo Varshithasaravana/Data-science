@@ -1,0 +1,70 @@
+list1=list()
+list2=[]
+list3=['hello',12,'v']
+print(list1)
+print(list2)
+print(list3)
+import numpy as np
+arr1=np.array([8,16,24,36,48])
+print("1D array=",arr1)
+print(arr1[-1])
+print(arr1[0:-1])
+print(arr1[0:6])
+arr2=np.array([[1,2,3],
+              [4,5,6],
+              [7,8,9]])
+print("2D array =")
+print(arr2)
+#slicing
+
+print("\nSlicing(1D Array)")
+print("Elements from index 1 to 3",arr1[1:4])
+print(arr2)
+print("\nSlicing (2D array)")
+print("First two rows and first two cloumns")
+print(arr2[0:2,0:2])
+#integer array indexing
+print("array1=",arr1)
+index_array=np.array([0,2,4])
+print("\nInteger array indexing")
+print("selected elements from arr1",arr1[index_array])
+index_array2=np.array([0,-2,-1])
+print("selected elements from arr1",arr1[index_array2])
+index_array2=np.array([-1,0,-2])
+print("selected elements from arr1",arr1[index_array2])
+
+#Boolean array indexing
+
+print(arr1)
+condition=arr1>25
+print("\nBoolean array indexing")
+print("condition(arr>25):",condition)
+print("Elenemts greater than 25:",arr1[condition])
+#Boolean indexing on 2D array
+print("array2:",arr2)
+print("\nElements greater than 5 in 2D array:")
+print(arr2[arr2>5])
+#Basic operations on Numpy Arrays
+print("array1",arr1)
+print("\nBasic operations:")
+print("Addition:",arr1+3)
+print("subtraction:",arr1-1)
+print("Multiplication:",arr1*2)
+print("Dividion:",arr1/3)
+print("Floor division:",arr1//3)
+print("Modulus:",arr1%3)
+#Array-to-array operations
+import numpy as np
+arr1=np.array([10,20,30,40,50])
+print("array1=",arr1)
+arr3=np.array([1,2,3,4,5])
+print("array3=",arr3)
+print("\nArray to array addition:")
+print(arr1+arr3)
+#statistical operations
+print("arr1=",arr1)
+print("\nstatistical operations")
+print("sum:",np.sum(arr1))
+print("mean:",np.mean(arr1))
+print("maximum:",np.max(arr1))
+print("minimum:",np.min(arr1))
